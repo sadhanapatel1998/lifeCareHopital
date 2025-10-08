@@ -48319,9 +48319,10 @@ footer.site-footer.footer-dark .fb-inner {
   transition: all 0.3s ease-in-out;
   cursor: pointer;
 }
-.social-buttons-container .button i {
-  font-size: 20px;
-  color: #fff;
+.social-buttons-container .button a i {
+    font-size: 20px !important;
+    color: #fff !important;
+    padding-top: 5px;
 }
 
 .social-buttons-container .button:hover {

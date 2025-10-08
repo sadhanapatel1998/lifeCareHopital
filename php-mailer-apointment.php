@@ -76,7 +76,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             ];
 
             $mail->setFrom('yourgmail@gmail.com', 'Appointment');
-            $mail->addAddress('patelsadhana98@gmail.com', 'Sadhana');
+            $mail->addAddress('Lifecare61@gmail.com', '');
 
             $mail->isHTML(true);
             $mail->Subject = "New Appointment" . ($subject ? ": $subject" : '');

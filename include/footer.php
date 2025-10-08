@@ -22,8 +22,8 @@
 		                            <div class="icon-content">
 		                                <h5 class="dz-title">Call Us</h5>
 		                                <p><a href="tel:92117 25272" class="text-body text-dark">+91 92117 25272</a>,
-									       <a href="tel:92117 25273" class="text-body text-dark">92117 25273</a>
-									    </p>
+		                                    <a href="tel:92117 25273" class="text-body text-dark">92117 25273</a>
+		                                </p>
 		                            </div>
 		                        </div>
 		                    </div>
@@ -124,19 +124,18 @@
 		                    </div>
 		                    <p class="mb-0"><strong style="color:#005862">Connect with Us
 		                        </strong></p>
+
 		                    <div class="widget widget_services ">
 		                        <div class="social-buttons-container ps-0">
 		                            <div class="button facebook">
-		                                <i class="fab fa-facebook-f fa-2x"></i>
-		                            </div>
-		                            <div class="button twitter">
-		                                <i class="fab fa-twitter fa-2x"></i>
-		                            </div>
-		                            <div class="button github">
-		                                <i class="fab fa-linkedin fa-2x"></i>
+		                                <a href="https://www.facebook.com/lifecarehospitall/" target="_blank">
+		                                    <i class="fab fa-facebook-f fa-2x"></i>
+		                                </a>
 		                            </div>
 		                            <div class="button instagram">
-		                                <i class="fab fa-instagram fa-2x"></i>
+		                                <a href="https://www.instagram.com/lifecarehospital12" target="_blank">
+		                                    <i class="fab fa-instagram fa-2x"></i>
+		                                </a>
 		                            </div>
 		                        </div>
 		                    </div>

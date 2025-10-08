@@ -298,7 +298,7 @@ $team_members = [
                      </div>
 
                      <div class="dz-separator style-4">
-                         <h6 class="title">Caring for your health, every step of the way.”.</h6>
+                         <h6 class="title">Caring for your health, every step of the way.</h6>
                          <a href="our-services.php"
                              class="btn btn-secondary separator-badge btn-rounded shadow-md fw-medium">View All
                              Services</a>

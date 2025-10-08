@@ -160,16 +160,16 @@
                     <div class="dz-social-icon">
                         <ul>
                             <li>
-                                <a href="https://www.facebook.com/jaanejamultispecialitydentalcentre" target="_blank">
+                                <a href="https://www.facebook.com/lifecarehospitall/" target="_blank">
                                     <i class="fa-brands fa-facebook-f"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="https://www.instagram.com/ja.anejadentalcentre/" target="_blank">
+                                <a href="https://www.instagram.com/lifecarehospital12" target="_blank">
                                     <i class="fa-brands fa-instagram"></i>
                                 </a>
                             </li>
-                            <li>
+                            <!-- <li>
                                 <a href="https://twitter.com" target="_blank">
                                     <i class="fa-brands fa-x-twitter"></i>
                                 </a>
@@ -178,7 +178,7 @@
                                 <a href="https://www.linkedin.com" target="_blank">
                                     <i class="fa-brands fa-linkedin"></i>
                                 </a>
-                            </li>
+                            </li> -->
                         </ul>
                     </div>
                 </div>
